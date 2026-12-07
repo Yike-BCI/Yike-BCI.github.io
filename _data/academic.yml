@@ -88,7 +88,7 @@ en:
   chief_scientist: Chief Scientist
   assistant_professor: Assistant Professor
   university: Beihang University
-  selected_papers: Featured Publications
+  all_news: All news
   publication_list: Publications
   bibliography_and_patents: Full bibliography and patents
   read_paper: Read the paper
@@ -124,7 +124,7 @@ zh-CN:
   chief_scientist: 首席科学家
   assistant_professor: 助理教授
   university: 北京航空航天大学
-  selected_papers: 代表论文
+  all_news: 全部动态
   publication_list: 学术论文
   bibliography_and_patents: 完整论文与专利
   read_paper: 阅读论文

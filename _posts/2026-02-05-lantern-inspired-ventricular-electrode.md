@@ -8,6 +8,8 @@ date: 2026-02-05 12:00:00 +0800
 article_date: '2026-02-05'
 permalink: /posts/lantern-inspired-ventricular-electrode/
 alternate: /zh/news/2026-02-05/
+image:
+  path: /assets/img/publications/lantern-electrode.png
 ---
 
 A study published online in *National Science Review* on February 5 describes a brain–computer interface that records electrical activity from the lateral ventricle, a fluid-filled space in the brain. The researchers drew on the shape of a traditional Chinese lantern to design a flexible electrode that unfolds against the ventricular wall. Yike Sun, Yaxuan Gao, and Kewei Wang contributed equally to the study.

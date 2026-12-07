@@ -14,7 +14,7 @@ layout: academic
       <p class="research-focus">{{ copy.research_focus }}</p>
       <p class="bio">{{ copy.biography }}</p>
       <div class="profile-actions">
-        <a class="profile-button" href="#featured-publications">{{ news.label }} <span aria-hidden="true">↓</span></a>
+        <a class="profile-button" href="#research-news">{{ news.label }} <span aria-hidden="true">↓</span></a>
         <a class="profile-contact" href="#contact">{{ copy.contact }}</a>
       </div>
     </div>
@@ -41,39 +41,14 @@ layout: academic
     </ul>
   </div>
 </section>
-<section class="wrap section" aria-labelledby="featured-publications">
+<section class="wrap section" id="featured-publications" aria-labelledby="research-news">
   <div class="section-heading">
-    <h2 id="featured-publications">{{ news.label }}</h2>
+    <h2 id="research-news">{{ news.label }}</h2>
+  </div>
+  {% include academic-posts.html %}
+  <p class="news-more">
     <a class="text-link" href="{{ news.url | relative_url }}">{{ copy.all_news }} <span aria-hidden="true">→</span></a>
-  </div>
-  <div class="featured-papers">
-    {% assign featured_papers = site.data.academic.papers | where: 'featured', true %}
-    {% for paper in featured_papers %}
-      {% assign title = paper.title %}
-      {% assign summary = paper.summary %}
-      {% assign figure_alt = paper.figure.alt %}
-      {% assign figure_caption = paper.figure.caption %}
-      {% if page.lang == 'zh-CN' %}
-        {% assign title = paper.title_zh %}
-        {% assign summary = paper.summary_zh %}
-        {% assign figure_alt = paper.figure.alt_zh %}
-        {% assign figure_caption = paper.figure.caption_zh %}
-      {% endif %}
-      <article class="featured-paper">
-        <div class="featured-copy">
-          <p class="paper-meta"><cite lang="en">{{ paper.journal }}</cite><span>{{ paper.date | date: '%Y' }}</span></p>
-          <h3>{{ title | escape }}</h3>
-          <p class="paper-summary">{{ summary | escape }}</p>
-          <p class="paper-metrics">{{ paper.quartile }} · {{ copy.impact_factor }} {{ paper.impact_factor }}</p>
-          <a class="paper-link" href="https://doi.org/{{ paper.doi }}" aria-label="{{ copy.read_paper }} · {{ title | escape }}">{{ copy.read_paper }} <span aria-hidden="true">↗</span></a>
-        </div>
-        <figure class="paper-figure">
-          <img src="{{ paper.figure.image | relative_url }}" alt="{{ figure_alt | escape }}" width="{{ paper.figure.width }}" height="{{ paper.figure.height }}" loading="lazy" decoding="async">
-          <figcaption>{{ figure_caption }}</figcaption>
-        </figure>
-      </article>
-    {% endfor %}
-  </div>
+  </p>
 </section>
 <section class="wrap section home-publications" id="publication-list" aria-labelledby="publication-list-heading">
   <div class="section-heading">

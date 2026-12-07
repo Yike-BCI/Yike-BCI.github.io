@@ -1,5 +1,8 @@
 {% assign updates = site.posts | where_exp: 'post', 'post.hidden != true' %}
-<ul class="news-list">
+{% if page.section == 'home' %}
+  {% assign updates = updates | slice: 0, 3 %}
+{% endif %}
+<ul class="{% if page.section == 'home' %}news-highlights{% else %}news-list{% endif %}">
   {% for post in updates %}
     {% assign post_date = post.date | date: '%Y-%m-%d' %}
     {% assign news_item = site.data.academic.news[post_date] %}
@@ -13,12 +16,20 @@
       {% assign title_language = 'zh-CN' %}
       {% assign post_url = post_date | prepend: '/zh/news/' | append: '/' %}
     {% endif %}
-    <li>
-      <time datetime="{{ post_date }}">{{ post_date }}</time>
-      <div lang="{{ title_language }}">
-        <a href="{{ post_url | relative_url }}" hreflang="{{ title_language }}">{{ title | escape }} <span aria-hidden="true">→</span></a>
-        {% if summary %}<p class="news-summary">{{ summary | escape }}</p>{% endif %}
+    {% assign image_url = post.image.path | default: post.image %}
+    <li{% if page.section == 'home' and image_url %} class="has-news-image"{% endif %}>
+      <div class="news-entry" lang="{{ title_language }}">
+        <time datetime="{{ post_date }}">{{ post_date }}</time>
+        <div>
+          <a class="news-headline" href="{{ post_url | relative_url }}" hreflang="{{ title_language }}">{{ title | escape }} <span aria-hidden="true">→</span></a>
+          {% if summary %}<p class="news-summary">{{ summary | escape }}</p>{% endif %}
+        </div>
       </div>
+      {% if page.section == 'home' and image_url %}
+        <div class="news-visual">
+          <img src="{{ image_url | relative_url }}" alt="" loading="lazy" decoding="async">
+        </div>
+      {% endif %}
     </li>
   {% endfor %}
 </ul>

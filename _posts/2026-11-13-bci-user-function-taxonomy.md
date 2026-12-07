@@ -8,6 +8,8 @@ date: 2026-11-13 12:00:00 +0800
 article_date: '2026-11-13'
 permalink: /posts/bci-user-function-taxonomy/
 alternate: /zh/news/2026-11-13/
+image:
+  path: /assets/img/publications/bci-user-function-taxonomy.png
 ---
 
 Choosing a letter on a screen and continuously steering a cursor call for different ways of measuring success. In a paper published online in *IEEE Reviews in Biomedical Engineering* on November 13, Yike Sun and colleagues propose a framework for classifying brain–computer interface (BCI) tasks by the function they serve for the user.

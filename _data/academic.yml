@@ -1,42 +1,18 @@
 papers:
   - title: Lateral Ventricular Brain-Computer Interface System with Lantern-Inspired Electrode for Stable Performance and Memory-Guided Decoding
-    featured: true
-    title_zh: 采用灯笼式电极的侧脑室脑机接口系统，实现稳定性能与记忆引导解码
     journal: National Science Review
     authors: '**Sun, Y**, Gao, Y, Wang, K, Sun, J, Chen, Y, Huang, C, Li, X, Yang, Y, Zhao, T, Zhu, H, Liu, R, Chen, X, Lu, B, & Gao, X'
     date: '2026-02-05'
     quartile: Q1
     impact_factor: '17.1'
     doi: 10.1093/nsr/nwag081
-    summary: A lantern-inspired flexible electrode for lateral ventricular recordings, evaluated for long-term signal stability and memory-guided decoding in animal experiments.
-    summary_zh: 研究在动物实验中评估了灯笼式柔性侧脑室电极的长期记录稳定性和记忆引导解码表现。
-    figure:
-      image: /assets/img/publications/lantern-electrode.png
-      width: 1322
-      height: 614
-      caption: Figure 1 · Lantern-inspired flexible ventricular electrode
-      caption_zh: 图 1 · 灯笼式柔性侧脑室电极
-      alt: The lantern-inspired electrode, its placement in the lateral ventricle, and simulations of its mechanical behavior.
-      alt_zh: 灯笼式电极的结构、侧脑室中的位置和力学仿真示意。
   - title: 'A User-Function Taxonomy for Brain-Computer Interfaces: From Task Definition to Evidence'
-    featured: true
-    title_zh: 脑机接口的用户功能分类：从任务定义到证据
     journal: IEEE Reviews in Biomedical Engineering
     authors: '**Sun, Y**, Chen, Y, Li, X, Huang, C, Chen, X, Wang, Y, & Gao, X'
     date: '2026-11-13'
     quartile: Q1
     impact_factor: '16.0'
     doi: 10.1109/RBME.2026.3748634
-    summary: Four user functions connect what a brain–computer interface task enables with the evidence needed to evaluate it.
-    summary_zh: 将脑机接口任务归纳为四类用户功能，并为每类功能梳理相应的评价证据。
-    figure:
-      image: /assets/img/publications/bci-user-function-taxonomy.png
-      width: 1080
-      height: 368
-      caption: Figure 2 · Information flow in the four TWSS classes
-      caption_zh: 图 2 · TWSS 四类用户功能的信息流
-      alt: The Type, Wield, Synthesize, and Sense categories illustrated with example tasks.
-      alt_zh: 通过示例任务展示 Type、Wield、Synthesize 和 Sense 四类用户功能。
   - title: Protist-dominated hard substrate faunas thrive at the deepest ocean depths
     authors: 'Song, X, Gooday, A. J., Gordon, D. P., Leduc, D, **Sun, Y**, Wang, Z, He, Q, Gao, Z, Ruthensteiner, B, Waeschenbach, A, Schwaha, T, Lin, X, Zhang, H, Rowden, A, Xu, H, Liu, S, Chen, S, Meng, L, Li, D, Alfiansah, Y. R., Guo, H, Du, M, & Peng, X'
     journal: Science
@@ -88,10 +64,9 @@ en:
   chief_scientist: Chief Scientist
   assistant_professor: Assistant Professor
   university: Beihang University
-  all_news: All news
+  all_news: View more news
   publication_list: Publications
   bibliography_and_patents: Full bibliography and patents
-  read_paper: Read the paper
   impact_factor: 2-year IF
   contact: Contact
   beihang_email: Beihang email
@@ -124,10 +99,9 @@ zh-CN:
   chief_scientist: 首席科学家
   assistant_professor: 助理教授
   university: 北京航空航天大学
-  all_news: 全部动态
+  all_news: 查看更多
   publication_list: 学术论文
   bibliography_and_patents: 完整论文与专利
-  read_paper: 阅读论文
   impact_factor: 两年影响因子
   contact: 联系方式
   beihang_email: 北航邮箱

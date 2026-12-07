@@ -266,16 +266,19 @@ cite { font-style: normal; }
 }
 
 .text-link { font-size: .9rem; font-weight: 700; }
-.text-link span, .news-list a span { white-space: nowrap; }
+.text-link span, .news-headline span { white-space: nowrap; }
 
-.featured-papers {
+.news-highlights {
   display: grid;
   gap: clamp(1.35rem, 2.5vw, 2.1rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.featured-paper {
+.news-highlights li {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  grid-template-columns: minmax(0, 1fr);
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: .8rem;
@@ -283,79 +286,59 @@ cite { font-style: normal; }
   box-shadow: 0 .65rem 2rem #173e7b09;
 }
 
-.featured-paper:nth-child(even) { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
-.featured-paper:nth-child(even) .paper-figure { grid-area: 1 / 1; }
-.featured-paper:nth-child(even) .featured-copy { grid-area: 1 / 2; }
+.news-highlights .has-news-image { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+.news-highlights .has-news-image:nth-child(even) { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+.news-highlights .has-news-image:nth-child(even) .news-visual { grid-area: 1 / 1; }
+.news-highlights .has-news-image:nth-child(even) .news-entry { grid-area: 1 / 2; }
 
-.featured-copy {
+.news-highlights .news-entry {
   display: flex;
   flex-direction: column;
   min-width: 0;
   justify-content: center;
+  gap: .75rem;
   padding: clamp(1.35rem, 3.2vw, 2.85rem);
 }
 
-.paper-meta {
-  display: flex;
-  flex-wrap: wrap;
+.news-highlights .news-headline {
+  display: inline-flex;
   align-items: baseline;
-  gap: .15rem .8rem;
-  margin: 0 0 .85rem;
-  color: var(--accent);
-  font-weight: 700;
-  font-size: .85rem;
-}
-
-.paper-meta span {
-  padding-inline-start: .8rem;
-  border-inline-start: 1px solid #bacdea;
-  color: var(--muted);
-  font-variant-numeric: tabular-nums;
-  line-height: 1.05;
-}
-
-.featured-copy h3 {
-  margin: 0 0 .9rem;
+  gap: .5rem;
   font: 400 clamp(1.58rem, 2.48vw, 2.34rem)/1.19 var(--serif);
   letter-spacing: -.026em;
   overflow-wrap: anywhere;
 }
 
-.paper-summary { margin: 0 0 .8rem; color: var(--muted); }
-.paper-metrics { margin: 0 0 .75rem; color: var(--muted); font-size: .87rem; }
+.news-highlights .news-headline span { margin: 0; font: 600 1rem/1 var(--sans); }
+.news-highlights .news-summary { margin-top: .75rem; }
 
-.paper-link {
-  display: inline-flex;
+.news-visual {
+  display: grid;
   align-items: center;
-  width: fit-content;
-  min-height: 2rem;
-  gap: .38rem;
-  color: var(--brand-blue);
-  font-size: .93rem;
-  font-weight: 700;
-  text-decoration-color: #9eb7dd;
-}
-
-.paper-link:hover { text-decoration-color: var(--brand-blue); }
-
-.paper-figure {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  margin: 0;
   padding: clamp(1rem, 3vw, 2.65rem);
   background: linear-gradient(142deg, #edf7ff, #f0f4fd);
 }
 
-.paper-figure img {
+.news-visual img {
   width: 100%;
+  max-height: 16rem;
   padding: .5rem;
   border: 1px solid #c7daf1;
   border-radius: .55rem;
   background: var(--white);
+  object-fit: contain;
 }
 
-.paper-figure figcaption { margin-top: .65rem; color: var(--muted); font-size: .85rem; }
+.news-more { margin: 1.2rem 0 0; text-align: end; }
+.news-more .text-link {
+  display: inline-block;
+  padding: .55rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--white);
+  text-decoration: none;
+}
+.news-more .text-link:hover { border-color: var(--accent); }
 
 .home-citations {
   display: grid;
@@ -385,20 +368,24 @@ cite { font-style: normal; }
 .news-list { margin: 0; padding: 0; list-style: none; }
 
 .news-list li {
-  display: grid;
-  grid-template-columns: minmax(6.2rem, .22fr) minmax(0, 1fr);
-  align-items: baseline;
-  gap: .35rem 1.2rem;
   padding: .95rem 0;
   border-top: 1px solid var(--line);
 }
 
+.news-list .news-entry {
+  display: grid;
+  grid-template-columns: minmax(6.2rem, .22fr) minmax(0, 1fr);
+  align-items: baseline;
+  gap: .35rem 1.2rem;
+}
+
 .news-list li:first-child { padding-top: 0; border-top: 0; }
 .news-list li:last-child { border-bottom: 1px solid var(--line); }
-.news-list time { color: var(--muted); font-size: .89rem; font-variant-numeric: tabular-nums; }
-.news-list a { color: var(--ink); font-size: 1.08rem; font-weight: 650; text-decoration: none; }
-.news-list a:hover { color: var(--accent); text-decoration: underline; }
-.news-list a span { margin-inline-start: .2rem; color: var(--accent); }
+.news-entry time { color: var(--muted); font-size: .89rem; font-variant-numeric: tabular-nums; }
+.news-headline { color: var(--ink); text-decoration: none; }
+.news-list .news-headline { font-size: 1.08rem; font-weight: 650; }
+.news-headline:hover { color: var(--accent); text-decoration: underline; }
+.news-headline span { margin-inline-start: .2rem; color: var(--accent); }
 .news-summary { margin: .25rem 0 0; color: var(--muted); font-size: .96rem; }
 .news-figure { margin: 1.5rem 0; }
 .news-figure figcaption { margin-top: .55rem; color: var(--muted); font-size: .88rem; }
@@ -454,8 +441,9 @@ cite { font-style: normal; }
 }
 
 @media (max-width: 46rem) {
-  .featured-paper, .featured-paper:nth-child(even) { grid-template-columns: 1fr; }
-  .featured-paper:nth-child(even) .featured-copy, .featured-paper:nth-child(even) .paper-figure { grid-area: auto; }
+  .news-highlights .has-news-image, .news-highlights .has-news-image:nth-child(even) { grid-template-columns: minmax(0, 1fr); }
+  .news-highlights .has-news-image:nth-child(even) .news-entry,
+  .news-highlights .has-news-image:nth-child(even) .news-visual { grid-area: auto; }
 }
 
 @media (max-width: 40rem) {
@@ -485,6 +473,6 @@ cite { font-style: normal; }
   .appointment + .appointment { border-inline-start: 0; border-top: 1px solid #d6e2f3; }
   .home-citations { grid-template-columns: 1fr; row-gap: .45rem; }
   .home-citations h3 { margin-top: 1rem; }
-  .footer-inner, .news-list li { grid-template-columns: 1fr; }
-  .news-list li { gap: .15rem; }
+  .footer-inner, .news-list .news-entry { grid-template-columns: 1fr; }
+  .news-list .news-entry { gap: .15rem; }
 }

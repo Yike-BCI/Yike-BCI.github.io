@@ -1,0 +1,14 @@
+{% assign copy = site.data.academic[page.lang] %}
+{% assign latest_year = site.data.academic.papers.first.date | date: '%Y' %}
+<h{{ publication_heading_level }} id="{{ latest_year }}">{{ latest_year }}</h{{ publication_heading_level }}>
+<ol class="citation-list" lang="en">
+  {% for paper in site.data.academic.papers %}
+    {% assign authors = paper.authors | markdownify | remove: '<p>' | remove: '</p>' | strip %}
+    <li id="{{ paper.doi | split: '/' | last }}">
+      {{ authors }} ({{ paper.date | date: '%Y' }}).
+      <a class="citation-title" href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a>.
+      <cite><strong>{{ paper.journal }}</strong></cite>{% if paper.journal_details %}, {{ paper.journal_details | escape }}{% endif %}.
+      <span class="citation-metrics" lang="{{ page.lang }}">{{ paper.quartile }} · {{ copy.impact_factor }} {{ paper.impact_factor }}</span>
+    </li>
+  {% endfor %}
+</ol>

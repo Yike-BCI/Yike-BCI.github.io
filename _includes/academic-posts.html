@@ -1,0 +1,18 @@
+{% assign updates = site.posts | where_exp: 'post', 'post.hidden != true' %}
+<ul class="news-list">
+  {% for post in updates %}
+    {% assign post_date = post.date | date: '%Y-%m-%d' %}
+    {% assign title = post.title %}
+    {% assign title_language = 'en' %}
+    {% assign post_url = post.url %}
+    {% if page.lang == 'zh-CN' and site.data.academic.news_zh[post_date] %}
+      {% assign title = site.data.academic.news_zh[post_date] %}
+      {% assign title_language = 'zh-CN' %}
+      {% assign post_url = post_date | prepend: '/zh/news/' | append: '/' %}
+    {% endif %}
+    <li>
+      <time datetime="{{ post_date }}">{{ post_date }}</time>
+      <a href="{{ post_url | relative_url }}" lang="{{ title_language }}" hreflang="{{ title_language }}">{{ title | escape }} <span aria-hidden="true">↗</span></a>
+    </li>
+  {% endfor %}
+</ul>

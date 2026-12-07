@@ -1,0 +1,6 @@
+---
+layout: academic-page
+---
+{% include academic-publication-list.html %}
+{% capture patents %}{% include academic-patents.md %}{% endcapture %}
+{{ patents | markdownify }}

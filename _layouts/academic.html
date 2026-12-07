@@ -1,0 +1,76 @@
+<!doctype html>
+{% assign language = page.lang | default: 'en' %}
+{% assign copy = site.data.academic[language] %}
+<html lang="{{ language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ copy.name }} | {{ copy.alternate_name }}</title>
+  {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% assign english_url = page.url %}
+  {% assign chinese_url = page.alternate %}
+  {% if language == 'zh-CN' %}
+    {% assign english_url = page.alternate %}
+    {% assign chinese_url = page.url %}
+  {% endif %}
+  <link rel="alternate" hreflang="en" href="{{ english_url | absolute_url }}">
+  <link rel="alternate" hreflang="zh-CN" href="{{ chinese_url | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ english_url | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicons/favicon.ico' | relative_url }}" sizes="any">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ copy.skip }}</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="{{ copy.home_url | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>
+        <img src="{{ '/assets/img/favicons/android-chrome-192x192.png' | relative_url }}" alt="" width="40" height="40">
+        {{ copy.name }}
+      </a>
+      <nav class="site-nav" aria-label="{{ copy.menu_label }}">
+        {% for item in copy.navigation %}
+          <a href="{{ item.url | relative_url }}"{% if page.section == item.section %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% endfor %}
+      </nav>
+      <nav class="language-switch" aria-label="{{ copy.language_label }}">
+        <a href="{{ english_url | relative_url }}" hreflang="en" lang="en"{% if language == 'en' %} aria-current="page"{% endif %}>English</a>
+        <a href="{{ chinese_url | relative_url }}" hreflang="zh-CN" lang="zh-CN"{% if language == 'zh-CN' %} aria-current="page"{% endif %}>中文</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    {{ content }}
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-inner">
+      <div>
+        <h2>{{ copy.contact }}</h2>
+        <dl class="contact-list">
+          <div><dt>{{ copy.beihang_email }}</dt><dd><a href="mailto:sunyike@buaa.edu.cn">sunyike@buaa.edu.cn</a></dd></div>
+          <div><dt>{{ copy.international_email }}</dt><dd><a href="mailto:sun.yk.bci@outlook.com">sun.yk.bci@outlook.com</a></dd></div>
+        </dl>
+      </div>
+      <div class="footer-links">
+        <h2>{{ copy.links }}</h2>
+        <ul>
+          <li><a href="https://shi.buaa.edu.cn/sunyike/zh_CN/index.htm">{{ copy.beihang_profile }}</a></li>
+          {% assign scholar = site.data.contact | where: 'type', 'google-scholar' | first %}
+          {% assign researchgate = site.data.contact | where: 'type', 'researchgate' | first %}
+          <li><a href="{{ scholar.url | escape }}">Google Scholar</a></li>
+          <li><a href="{{ researchgate.url | escape }}">ResearchGate</a></li>
+          <li><a href="https://github.com/{{ site.github.username }}">GitHub</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h2>{{ copy.institutions }}</h2>
+        <ul>
+          {% for institution in copy.institution_links %}
+            <li><a href="{{ institution.url | escape }}">{{ institution.label | escape }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

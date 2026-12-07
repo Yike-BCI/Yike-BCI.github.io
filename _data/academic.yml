@@ -1,0 +1,131 @@
+papers:
+  - title: Lateral Ventricular Brain-Computer Interface System with Lantern-Inspired Electrode for Stable Performance and Memory-Guided Decoding
+    featured: true
+    title_zh: 采用灯笼式电极的侧脑室脑机接口系统，实现稳定性能与记忆引导解码
+    journal: National Science Review
+    authors: '**Sun, Y**, Gao, Y, Wang, K, Sun, J, Chen, Y, Huang, C, Li, X, Yang, Y, Zhao, T, Zhu, H, Liu, R, Chen, X, Lu, B, & Gao, X'
+    date: '2026-02-05'
+    quartile: Q1
+    impact_factor: '17.1'
+    doi: 10.1093/nsr/nwag081
+    summary: A lantern-inspired flexible electrode for lateral ventricular recordings, evaluated for long-term signal stability and memory-guided decoding in animal experiments.
+    summary_zh: 研究在动物实验中评估了灯笼式柔性侧脑室电极的长期记录稳定性和记忆引导解码表现。
+    figure:
+      image: /assets/img/publications/lantern-electrode.png
+      width: 1322
+      height: 614
+      caption: Figure 1 · Lantern-inspired flexible ventricular electrode
+      caption_zh: 图 1 · 灯笼式柔性侧脑室电极
+      alt: The lantern-inspired electrode, its placement in the lateral ventricle, and simulations of its mechanical behavior.
+      alt_zh: 灯笼式电极的结构、侧脑室中的位置和力学仿真示意。
+  - title: 'A User-Function Taxonomy for Brain-Computer Interfaces: From Task Definition to Evidence'
+    featured: true
+    title_zh: 脑机接口的用户功能分类：从任务定义到证据
+    journal: IEEE Reviews in Biomedical Engineering
+    authors: '**Sun, Y**, Chen, Y, Li, X, Huang, C, Chen, X, Wang, Y, & Gao, X'
+    date: '2026-11-13'
+    quartile: Q1
+    impact_factor: '16.0'
+    doi: 10.1109/RBME.2026.3748634
+    summary: Four user functions connect what a brain–computer interface task enables with the evidence needed to evaluate it.
+    summary_zh: 将脑机接口任务归纳为四类用户功能，并为每类功能梳理相应的评价证据。
+    figure:
+      image: /assets/img/publications/bci-user-function-taxonomy.png
+      width: 1080
+      height: 368
+      caption: Figure 2 · Information flow in the four TWSS classes
+      caption_zh: 图 2 · TWSS 四类用户功能的信息流
+      alt: The Type, Wield, Synthesize, and Sense categories illustrated with example tasks.
+      alt_zh: 通过示例任务展示 Type、Wield、Synthesize 和 Sense 四类用户功能。
+  - title: Protist-dominated hard substrate faunas thrive at the deepest ocean depths
+    authors: 'Song, X, Gooday, A. J., Gordon, D. P., Leduc, D, **Sun, Y**, Wang, Z, He, Q, Gao, Z, Ruthensteiner, B, Waeschenbach, A, Schwaha, T, Lin, X, Zhang, H, Rowden, A, Xu, H, Liu, S, Chen, S, Meng, L, Li, D, Alfiansah, Y. R., Guo, H, Du, M, & Peng, X'
+    journal: Science
+    journal_details: '392(6799), 749–754'
+    date: '2026-05-14'
+    quartile: Q1
+    impact_factor: '45.8'
+    doi: 10.1126/science.aea7086
+
+news_zh:
+  '2025-01-15': 通过构建离子电流通路，实现高效的非植入式脑机接口
+  '2024-12-02': 脑机接口的信号采集：医工交叉视角综述
+  '2024-09-19': Dual-Alpha 双频 SSVEP 脑机接口数据集发布
+  '2024-06-01': 基于双眼视觉资源差异的高效双频 SSVEP 脑机接口
+
+en:
+  name: Yike Sun
+  alternate_name: 孙艺珂
+  alternate_name_lang: zh-CN
+  profile_photo: Portrait of Yike Sun
+  language_label: Site language
+  menu_label: Main navigation
+  home_url: /
+  navigation:
+    - { section: publications, url: /publications/, label: Publications }
+    - { section: news, url: /news/, label: Research News }
+    - { section: awards, url: /awards/, label: Awards }
+  research_focus: Non-invasive and minimally invasive brain–computer interface systems.
+  biography: At Beihang, I work in the School of Biological Science and Medical Engineering. I received my PhD from Tsinghua University in 2025 and my BEng from Northeastern University, China, in 2020. My work has been supported by the Postdoctoral Innovation Talents Support Program and the Young Elite Scientists Sponsorship Program for doctoral students.
+  appointments: Current appointments
+  chief_scientist: Chief Scientist
+  assistant_professor: Assistant Professor
+  university: Beihang University
+  selected_papers: Featured Publications
+  publication_list: Publications
+  bibliography_and_patents: Full bibliography and patents
+  read_paper: Read the paper
+  impact_factor: 2-year IF
+  research_news: Research News
+  recent_papers: Recent papers
+  news_archive: Research updates
+  contact: Contact
+  beihang_email: Beihang email
+  international_email: International email
+  beihang_profile: Beihang faculty profile
+  links: Academic links
+  institutions: Related institutions
+  institution_links:
+    - { url: 'https://ygy.buaa.edu.cn', label: School of Engineering Medicine at Beihang }
+    - { url: 'https://bme.buaa.edu.cn', label: School of Biological Science and Medical Engineering at Beihang }
+    - { url: 'https://bci.med.tsinghua.edu.cn', label: Tsinghua University BCI Lab }
+    - { url: 'https://bme.cams.cn', label: Institute of Biomedical Engineering at CAMS }
+  skip: Skip to content
+
+zh-CN:
+  name: 孙艺珂
+  alternate_name: Yike Sun
+  alternate_name_lang: en
+  profile_photo: 孙艺珂的证件照
+  language_label: 网站语言
+  menu_label: 主导航
+  home_url: /zh/
+  navigation:
+    - { section: publications, url: /zh/publications/, label: 学术论文 }
+    - { section: news, url: /zh/news/, label: 科研动态 }
+    - { section: awards, url: /zh/awards/, label: 荣誉奖励 }
+  research_focus: 无创与微创脑机接口系统研究。
+  biography: 我在北京航空航天大学生物与医学工程学院任教。2025 年获清华大学工学博士学位，2020 年获东北大学工学学士学位。入选博士后创新人才支持计划和中国科协青年人才托举工程博士生专项。
+  appointments: 现任职务
+  chief_scientist: 首席科学家
+  assistant_professor: 助理教授
+  university: 北京航空航天大学
+  selected_papers: 代表论文
+  publication_list: 学术论文
+  bibliography_and_patents: 完整论文与专利
+  read_paper: 阅读论文
+  impact_factor: 两年影响因子
+  research_news: 科研动态
+  recent_papers: 最新论文
+  news_archive: 研究进展
+  contact: 联系方式
+  beihang_email: 北航邮箱
+  international_email: 国际邮箱
+  beihang_profile: 北航教师主页
+  links: 学术链接
+  institutions: 相关机构
+  institution_links:
+    - { url: 'https://ygy.buaa.edu.cn', label: 北航医学科学与工程学院 }
+    - { url: 'https://bme.buaa.edu.cn', label: 北航生物与医学工程学院 }
+    - { url: 'https://bci.med.tsinghua.edu.cn', label: 清华大学脑机接口实验室 }
+    - { url: 'https://bme.cams.cn', label: 中国医学科学院生物医学工程研究所 }
+  skip: 跳到正文

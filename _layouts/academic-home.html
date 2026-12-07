@@ -1,0 +1,85 @@
+---
+layout: academic
+---
+{% assign copy = site.data.academic[page.lang] %}
+{% assign publications = copy.navigation | where: 'section', 'publications' | first %}
+<section class="profile" aria-labelledby="profile-name">
+  <div class="wrap profile-inner">
+    <div class="profile-copy">
+      <div class="profile-name">
+        <h1 id="profile-name">{{ copy.name }}</h1>
+        <p class="alternate-name" lang="{{ copy.alternate_name_lang }}">{{ copy.alternate_name }}</p>
+      </div>
+      <p class="research-focus">{{ copy.research_focus }}</p>
+      <p class="bio">{{ copy.biography }}</p>
+      <div class="profile-actions">
+        <a class="profile-button" href="#featured-publications">{{ copy.selected_papers }} <span aria-hidden="true">↓</span></a>
+        <a class="profile-contact" href="#contact">{{ copy.contact }}</a>
+      </div>
+    </div>
+    <div class="portrait-frame">
+      <img src="{{ '/assets/img/beihang-portrait.png' | relative_url }}" alt="{{ copy.profile_photo }}" width="248" height="298" fetchpriority="high">
+    </div>
+  </div>
+  <div class="wrap profile-appointments">
+    <ul class="appointments" aria-label="{{ copy.appointments }}">
+      <li class="appointment">
+        <span class="appointment-logo synecho-logo"><img src="{{ '/assets/img/branding/synecho.png' | relative_url }}" alt="" width="1254" height="1254"></span>
+        <div>
+          <p class="appointment-institution" lang="en">SynEcho</p>
+          <p class="appointment-role">{{ copy.chief_scientist }}</p>
+        </div>
+      </li>
+      <li class="appointment">
+        <span class="appointment-logo"><img src="{{ '/assets/img/branding/beihang-crest.jpg' | relative_url }}" alt="" width="600" height="600"></span>
+        <div>
+          <p class="appointment-institution">{{ copy.university }}</p>
+          <p class="appointment-role">{{ copy.assistant_professor }}</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="wrap section" aria-labelledby="featured-publications">
+  <div class="section-heading">
+    <h2 id="featured-publications">{{ copy.selected_papers }}</h2>
+    <a class="text-link" href="#publication-list">{{ copy.publication_list }} <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="featured-papers">
+    {% assign featured_papers = site.data.academic.papers | where: 'featured', true %}
+    {% for paper in featured_papers %}
+      {% assign title = paper.title %}
+      {% assign summary = paper.summary %}
+      {% assign figure_alt = paper.figure.alt %}
+      {% assign figure_caption = paper.figure.caption %}
+      {% if page.lang == 'zh-CN' %}
+        {% assign title = paper.title_zh %}
+        {% assign summary = paper.summary_zh %}
+        {% assign figure_alt = paper.figure.alt_zh %}
+        {% assign figure_caption = paper.figure.caption_zh %}
+      {% endif %}
+      <article class="featured-paper">
+        <div class="featured-copy">
+          <p class="paper-meta"><cite lang="en">{{ paper.journal }}</cite><span>{{ paper.date | date: '%Y' }}</span></p>
+          <h3>{{ title | escape }}</h3>
+          <p class="paper-summary">{{ summary | escape }}</p>
+          <p class="paper-metrics">{{ paper.quartile }} · {{ copy.impact_factor }} {{ paper.impact_factor }}</p>
+          <a class="paper-link" href="https://doi.org/{{ paper.doi }}" aria-label="{{ copy.read_paper }} · {{ title | escape }}">{{ copy.read_paper }} <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="paper-figure">
+          <img src="{{ paper.figure.image | relative_url }}" alt="{{ figure_alt | escape }}" width="{{ paper.figure.width }}" height="{{ paper.figure.height }}" loading="lazy" decoding="async">
+          <figcaption>{{ figure_caption }}</figcaption>
+        </figure>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+<section class="wrap section home-publications" id="publication-list" aria-labelledby="publication-list-heading">
+  <div class="section-heading">
+    <h2 id="publication-list-heading">{{ copy.publication_list }}</h2>
+    <a class="text-link" href="{{ publications.url | relative_url }}">{{ copy.bibliography_and_patents }} <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="home-citations">
+    {% include academic-publication-list.html %}
+  </div>
+</section>

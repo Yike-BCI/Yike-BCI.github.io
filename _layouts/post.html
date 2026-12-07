@@ -17,6 +17,11 @@ script_includes:
 <article class="px-1" data-toc="{{ enable_toc }}">
   <header>
     <h1 data-toc-skip>{{ page.title }}</h1>
+    {% assign publication_day = page.date | date: '%Y-%m-%d' %}
+    {% if site.data.academic.news_zh[publication_day] %}
+      {% assign translation = publication_day | prepend: '/zh/news/' | append: '/' %}
+      <a href="{{ translation | relative_url }}" lang="zh-CN" hreflang="zh-CN">中文版</a>
+    {% endif %}
     {% if page.description %}
       <p class="post-desc fw-light mb-4">{{ page.description }}</p>
     {% endif %}

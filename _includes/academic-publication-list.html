@@ -1,0 +1,5 @@
+{% assign publication_heading_level = 2 %}
+{% if page.section == 'home' %}{% assign publication_heading_level = 3 %}{% endif %}
+{% include academic-latest-papers.html %}
+{% capture previous_publications %}{% include academic-previous-publications.md %}{% endcapture %}
+{{ previous_publications | markdownify }}

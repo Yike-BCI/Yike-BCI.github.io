@@ -17,14 +17,14 @@ timezone: Asia/Shanghai
 title: Yike Sun
 
 tagline: | # it will display as the subtitle
-  Assistant Professor, School of Biological Science and Medical Engineering, BUAA, Beihang University, Beijing, China.
+  Chief Scientist at SynEcho. Assistant Professor, School of Biological Science and Medical Engineering, Beihang University.
 
 # used by seo meta and the atom feed
 description: brain-computer interface, sun yike, yike sun, beihang university, BUAA, 孙艺珂, 北京航空航天大学, 北航, 脑-机接口
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://yike-bci.github.io"
+url: "https://www.sunyike.org"
 
 github:
   username: Yike-BCI # change to your GitHub username
@@ -95,11 +95,11 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: 1.jpg
+avatar: /assets/img/beihang-portrait.png
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
-social_preview_image: 1.jpg # string, local or CORS resources
+social_preview_image: /assets/img/beihang-portrait.png # string, local or CORS resources
 
 # boolean type, the global switch for TOC in posts.
 toc: true

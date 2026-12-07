@@ -1,0 +1,12 @@
+---
+layout: academic
+---
+<article class="wrap inner-page">
+  <header class="page-heading">
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.article_date %}<p class="article-date"><time datetime="{{ page.article_date }}">{{ page.article_date }}</time></p>{% endif %}
+  </header>
+  <div class="reading-content">
+    {{ content }}
+  </div>
+</article>

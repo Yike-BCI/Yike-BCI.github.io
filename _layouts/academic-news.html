@@ -1,21 +1,4 @@
 ---
 layout: academic-page
 ---
-{% assign copy = site.data.academic[page.lang] %}
-{% assign recent_papers = site.data.academic.papers | where: 'featured', true | sort: 'date' | reverse %}
-<h2>{{ copy.recent_papers }}</h2>
-<ul class="news-list">
-  {% for paper in recent_papers %}
-    {% assign title = paper.title %}
-    {% if page.lang == 'zh-CN' %}{% assign title = paper.title_zh %}{% endif %}
-    <li>
-      <time datetime="{{ paper.date }}">{{ paper.date }}</time>
-      <div>
-        <a href="https://doi.org/{{ paper.doi }}" hreflang="en">{{ title | escape }} <span aria-hidden="true">↗</span></a>
-        <p class="news-journal"><cite lang="en">{{ paper.journal }}</cite></p>
-      </div>
-    </li>
-  {% endfor %}
-</ul>
-<h2>{{ copy.news_archive }}</h2>
 {% include academic-posts.html %}

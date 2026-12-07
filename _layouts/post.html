@@ -18,7 +18,7 @@ script_includes:
   <header>
     <h1 data-toc-skip>{{ page.title }}</h1>
     {% assign publication_day = page.date | date: '%Y-%m-%d' %}
-    {% if site.data.academic.news_zh[publication_day] %}
+    {% if site.data.academic.news[publication_day].title_zh %}
       {% assign translation = publication_day | prepend: '/zh/news/' | append: '/' %}
       <a href="{{ translation | relative_url }}" lang="zh-CN" hreflang="zh-CN">中文版</a>
     {% endif %}

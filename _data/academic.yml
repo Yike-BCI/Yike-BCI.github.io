@@ -46,11 +46,29 @@ papers:
     impact_factor: '45.8'
     doi: 10.1126/science.aea7086
 
-news_zh:
-  '2025-01-15': 通过构建离子电流通路，实现高效的非植入式脑机接口
-  '2024-12-02': 脑机接口的信号采集：医工交叉视角综述
-  '2024-09-19': Dual-Alpha 双频 SSVEP 脑机接口数据集发布
-  '2024-06-01': 基于双眼视觉资源差异的高效双频 SSVEP 脑机接口
+news:
+  '2026-11-13':
+    title_zh: 从用户任务出发，为脑机接口建立分类框架
+    summary_zh: TWSS 框架归纳了脑机接口的四类用户功能，并说明每类任务需要哪些评价证据。
+  '2026-02-05':
+    title_zh: 灯笼式柔性电极在侧脑室实现稳定脑信号记录
+    summary_zh: 研究团队在大鼠实验中用柔性电极实现侧脑室长期记录，并对记忆引导的行为选择进行解码。
+  '2025-01-15':
+    title_zh: 通过构建离子电流通路，实现高效的非植入式脑机接口
+    summary_en: An artificial ionic pathway carried cortical signals to the scalp in animal experiments.
+    summary_zh: 动物实验使用人工离子电流通路，将皮层信号传导至头皮表面进行记录。
+  '2024-12-02':
+    title_zh: 脑机接口的信号采集：医工交叉视角综述
+    summary_en: The review surveys nine approaches to acquiring BCI signals from clinical and engineering perspectives.
+    summary_zh: 综述从临床和工程视角梳理了九类脑机接口信号采集技术及各自面临的挑战。
+  '2024-09-19':
+    title_zh: Dual-Alpha 双频 SSVEP 脑机接口数据集发布
+    summary_en: Dual-Alpha brings together 21,000 EEG trials collected across three dual-frequency SSVEP paradigms.
+    summary_zh: Dual-Alpha 收录了三种双频 SSVEP 范式下的 21,000 次脑电试验记录。
+  '2024-06-01':
+    title_zh: 基于双眼视觉资源差异的高效双频 SSVEP 脑机接口
+    summary_en: Using differences between the eyes' visual responses, the system distinguishes 40 targets with 20 frequency combinations.
+    summary_zh: 研究利用双眼视觉响应差异，以 20 种频率组合区分 40 个刺激目标。
 
 en:
   name: Yike Sun
@@ -75,9 +93,6 @@ en:
   bibliography_and_patents: Full bibliography and patents
   read_paper: Read the paper
   impact_factor: 2-year IF
-  research_news: Research News
-  recent_papers: Recent papers
-  news_archive: Research updates
   contact: Contact
   beihang_email: Beihang email
   international_email: International email
@@ -114,9 +129,6 @@ zh-CN:
   bibliography_and_patents: 完整论文与专利
   read_paper: 阅读论文
   impact_factor: 两年影响因子
-  research_news: 科研动态
-  recent_papers: 最新论文
-  news_archive: 研究进展
   contact: 联系方式
   beihang_email: 北航邮箱
   international_email: 国际邮箱

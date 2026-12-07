@@ -2,17 +2,23 @@
 <ul class="news-list">
   {% for post in updates %}
     {% assign post_date = post.date | date: '%Y-%m-%d' %}
+    {% assign news_item = site.data.academic.news[post_date] %}
     {% assign title = post.title %}
+    {% assign summary = post.description | default: news_item.summary_en %}
     {% assign title_language = 'en' %}
     {% assign post_url = post.url %}
-    {% if page.lang == 'zh-CN' and site.data.academic.news_zh[post_date] %}
-      {% assign title = site.data.academic.news_zh[post_date] %}
+    {% if page.lang == 'zh-CN' and news_item.title_zh %}
+      {% assign title = news_item.title_zh %}
+      {% assign summary = news_item.summary_zh %}
       {% assign title_language = 'zh-CN' %}
       {% assign post_url = post_date | prepend: '/zh/news/' | append: '/' %}
     {% endif %}
     <li>
       <time datetime="{{ post_date }}">{{ post_date }}</time>
-      <a href="{{ post_url | relative_url }}" lang="{{ title_language }}" hreflang="{{ title_language }}">{{ title | escape }} <span aria-hidden="true">↗</span></a>
+      <div lang="{{ title_language }}">
+        <a href="{{ post_url | relative_url }}" hreflang="{{ title_language }}">{{ title | escape }} <span aria-hidden="true">→</span></a>
+        {% if summary %}<p class="news-summary">{{ summary | escape }}</p>{% endif %}
+      </div>
     </li>
   {% endfor %}
 </ul>

@@ -393,12 +393,15 @@ cite { font-style: normal; }
   border-top: 1px solid var(--line);
 }
 
+.news-list li:first-child { padding-top: 0; border-top: 0; }
 .news-list li:last-child { border-bottom: 1px solid var(--line); }
 .news-list time { color: var(--muted); font-size: .89rem; font-variant-numeric: tabular-nums; }
-.news-list a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.news-list a { color: var(--ink); font-size: 1.08rem; font-weight: 650; text-decoration: none; }
 .news-list a:hover { color: var(--accent); text-decoration: underline; }
 .news-list a span { margin-inline-start: .2rem; color: var(--accent); }
-.news-journal { margin: .25rem 0 0; color: var(--muted); font-size: .9rem; }
+.news-summary { margin: .25rem 0 0; color: var(--muted); font-size: .96rem; }
+.news-figure { margin: 1.5rem 0; }
+.news-figure figcaption { margin-top: .55rem; color: var(--muted); font-size: .88rem; }
 
 .inner-page { padding-block: clamp(2.7rem, 5vw, 5rem); }
 

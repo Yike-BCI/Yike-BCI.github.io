@@ -23,6 +23,9 @@ papers:
     doi: 10.1126/science.aea7086
 
 news:
+  '2026-12-19':
+    title_zh: 孙艺珂获《Brain Horizons》青年学者奖
+    summary_zh: 孙艺珂的研究关注如何采集脑信号，以及如何评价脑机接口在不同任务中的表现。
   '2026-11-13':
     title_zh: 从用户任务出发，为脑机接口建立分类框架
     summary_zh: TWSS 框架归纳了脑机接口的四类用户功能，并说明每类任务需要哪些评价证据。

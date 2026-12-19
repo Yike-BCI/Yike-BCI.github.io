@@ -8,6 +8,10 @@ section: awards
 alternate: /zh/awards/
 ---
 
+## 2026
+
+1. [Brain Horizons Young Scholar Award]({{ '/posts/brain-horizons-young-scholar-award/' | relative_url }}).
+
 ## 2025
 1. Postdoctoral Innovation Talents Support Program, funded by Ministry of Human Resources and Social Security of the People's Republic of China (MOHRSS).
 2. Trusted Reviewer, awarded by Institute of Physics (IOP) Publishing.

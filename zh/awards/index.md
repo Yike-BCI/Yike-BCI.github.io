@@ -5,6 +5,10 @@ lang: zh-CN
 section: awards
 alternate: /awards/
 ---
+## 2026
+
+1. [《Brain Horizons》青年学者奖]({{ '/zh/news/2026-12-19/' | relative_url }})。
+
 ## 2025
 
 1. 博士后创新人才支持计划，人力资源和社会保障部资助。

@@ -310,6 +310,7 @@ cite { font-style: normal; }
 }
 
 .news-highlights .news-headline span { margin: 0; font: 600 1rem/1 var(--sans); }
+.news-highlights .news-headline, .page-heading h1 { text-wrap: balance; }
 .news-highlights .news-summary { margin-top: .75rem; }
 
 .news-visual {

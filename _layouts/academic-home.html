@@ -11,6 +11,10 @@ layout: academic
         <h1 id="profile-name">{{ copy.name }}</h1>
         <p class="alternate-name" lang="{{ copy.alternate_name_lang }}">{{ copy.alternate_name }}</p>
       </div>
+      <p class="appointment">
+        <img src="{{ '/assets/img/branding/beihang-crest.jpg' | relative_url }}" alt="" width="600" height="600">
+        <span>{{ copy.appointment }}</span>
+      </p>
       <p class="research-focus">{{ copy.research_focus }}</p>
       <p class="bio">{{ copy.biography }}</p>
       <div class="profile-actions">
@@ -21,24 +25,6 @@ layout: academic
     <div class="portrait-frame">
       <img src="{{ '/assets/img/beihang-portrait.png' | relative_url }}" alt="{{ copy.profile_photo }}" width="248" height="298" fetchpriority="high">
     </div>
-  </div>
-  <div class="wrap profile-appointments">
-    <ul class="appointments" aria-label="{{ copy.appointments }}">
-      <li class="appointment">
-        <span class="appointment-logo synecho-logo"><img src="{{ '/assets/img/branding/synecho.png' | relative_url }}" alt="" width="1254" height="1254"></span>
-        <div>
-          <p class="appointment-institution" lang="en">SynEcho</p>
-          <p class="appointment-role">{{ copy.chief_scientist }}</p>
-        </div>
-      </li>
-      <li class="appointment">
-        <span class="appointment-logo"><img src="{{ '/assets/img/branding/beihang-crest.jpg' | relative_url }}" alt="" width="600" height="600"></span>
-        <div>
-          <p class="appointment-institution">{{ copy.university }}</p>
-          <p class="appointment-role">{{ copy.assistant_professor }}</p>
-        </div>
-      </li>
-    </ul>
   </div>
 </section>
 <section class="wrap section" id="featured-publications" aria-labelledby="research-news">

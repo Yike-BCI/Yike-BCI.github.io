@@ -10,7 +10,7 @@ image:
   path: /assets/img/awards/brain-horizons-young-scholar-award.png
 ---
 
-《Brain Horizons》向北京航空航天大学助理教授、SynEcho 首席科学家孙艺珂颁发青年学者奖（Brain Horizons Young Scholar Award）。
+《Brain Horizons》向北京航空航天大学助理教授孙艺珂颁发青年学者奖（Brain Horizons Young Scholar Award）。
 
 孙艺珂主要从事无创与微创脑机接口研究。在近期的一项研究中，他与合作者利用[灯笼式柔性电极]({{ '/zh/news/2026-02-05/' | relative_url }})，在大鼠侧脑室内长期记录脑电信号。在另一项研究中，团队从用户需要完成的任务出发，提出了[脑机接口分类框架]({{ '/zh/news/2026-11-13/' | relative_url }})，并讨论了如何评价系统在不同任务中的表现。
 

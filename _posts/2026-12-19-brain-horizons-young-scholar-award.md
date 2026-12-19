@@ -12,7 +12,7 @@ image:
   path: /assets/img/awards/brain-horizons-young-scholar-award.png
 ---
 
-The journal *Brain Horizons* has presented its Young Scholar Award to Yike Sun, an assistant professor at Beihang University and chief scientist at SynEcho.
+The journal *Brain Horizons* has presented its Young Scholar Award to Yike Sun, an assistant professor at Beihang University.
 
 Sun studies non-invasive and minimally invasive brain–computer interfaces. In one recent study, he and his colleagues used a [lantern-inspired electrode]({{ '/posts/lantern-inspired-ventricular-electrode/' | relative_url }}) to record brain signals from the lateral ventricle in rats. In another, they proposed a [framework for classifying brain–computer interfaces]({{ '/posts/bci-user-function-taxonomy/' | relative_url }}) by the tasks they help users perform.
 

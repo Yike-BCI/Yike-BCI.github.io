@@ -63,10 +63,7 @@ en:
     - { section: awards, url: /awards/, label: Awards }
   research_focus: Non-invasive and minimally invasive brain–computer interface systems.
   biography: At Beihang, I work in the School of Biological Science and Medical Engineering. I received my PhD from Tsinghua University in 2025 and my BEng from Northeastern University, China, in 2020. My work has been supported by the Postdoctoral Innovation Talents Support Program and the Young Elite Scientists Sponsorship Program for doctoral students.
-  appointments: Current appointments
-  chief_scientist: Chief Scientist
-  assistant_professor: Assistant Professor
-  university: Beihang University
+  appointment: Assistant Professor, Beihang University
   all_news: View more news
   publication_list: Publications
   bibliography_and_patents: Full bibliography and patents
@@ -98,10 +95,7 @@ zh-CN:
     - { section: awards, url: /zh/awards/, label: 荣誉奖励 }
   research_focus: 无创与微创脑机接口系统研究。
   biography: 我在北京航空航天大学生物与医学工程学院任教。2025 年获清华大学工学博士学位，2020 年获东北大学工学学士学位。入选博士后创新人才支持计划和中国科协青年人才托举工程博士生专项。
-  appointments: 现任职务
-  chief_scientist: 首席科学家
-  assistant_professor: 助理教授
-  university: 北京航空航天大学
+  appointment: 北京航空航天大学助理教授
   all_news: 查看更多
   publication_list: 学术论文
   bibliography_and_patents: 完整论文与专利
